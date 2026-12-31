@@ -1,0 +1,18 @@
+[
+  {
+    "category": "Programmazione",
+    "items": ["Python", "Java", "Go"]
+  },
+  {
+    "category": "Web",
+    "items": ["HTML", "PHP"]
+  },
+  {
+    "category": "Database",
+    "items": ["PostgreSQL", "MySQL"]
+  },
+  {
+    "category": "Strumenti",
+    "items": ["Excel", "Git", "Matlab"]
+  }
+]
