@@ -17,3 +17,12 @@ body {
 h2 {
     color: var(--colore-accento);
 }
+
+a {
+    color: var(--colore-testo);
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: var(--colore-accento);
+}
