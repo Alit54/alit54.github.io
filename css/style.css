@@ -38,3 +38,32 @@ nav ul {
     list-style: none;
     padding: 0;
 }
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 3rem;
+    padding: 4rem 0;
+}
+
+.intro {
+    flex: 1 1 24rem;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.ruolo {
+    font-weight: 600;
+    color: var(--colore-accento);
+}
+
+.foto {
+    max-width: 100%;
+    height: auto;
+}
